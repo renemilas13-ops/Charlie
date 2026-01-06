@@ -1,0 +1,34 @@
+:root{--bg:#0b1220;--card:#0f1b34;--alt:#0c162b;--text:#e8eefc;--muted:#a7b3d1;--brand:#4da3ff;--border:rgba(255,255,255,.08)}
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--text);background:linear-gradient(180deg,var(--bg),#060a14)}
+a{color:var(--text);text-decoration:none} a:hover{opacity:.9}
+.container{max-width:980px;margin:0 auto;padding:16px}
+.top{position:sticky;top:0;background:rgba(11,18,32,.8);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10}
+.top .container{display:flex;align-items:center;gap:12px}
+.brand{font-weight:700;letter-spacing:.2px}
+.nav{display:none;gap:12px;margin-left:auto}
+@media(min-width:700px){.nav{display:flex}}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:rgba(255,255,255,.04)}
+.btn-primary{background:var(--brand);border-color:transparent;color:#001229;font-weight:700}
+.btn-outline{background:transparent}
+.hero{padding:28px 0}
+.hero-grid{display:grid;gap:16px}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.4fr .6fr;align-items:start}}
+h1{margin:0 0 10px;font-size:34px;line-height:1.1}
+h2{margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px}
+.section{padding:26px 0}
+.section.alt{background:rgba(255,255,255,.02);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.grid{display:grid;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+.muted{color:var(--muted)} .small{font-size:12px}
+.bullets{margin:12px 0 0;padding-left:18px}
+.gallery{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:800px){.gallery{grid-template-columns:repeat(4,1fr)}}
+.ph{border:1px dashed var(--border);border-radius:12px;padding:18px;text-align:center;color:var(--muted);background:rgba(255,255,255,.02)}
+.contact{display:grid;gap:12px}
+@media(min-width:900px){.contact{grid-template-columns:1fr 1fr}}
+label{display:block;font-size:14px;margin:8px 0}
+input,textarea{width:100%;margin-top:6px;padding:10px;border-radius:10px;border:1px solid var(--border);background:#0a1224;color:var(--text)}
+.footer{padding:18px 0;color:var(--muted)}
+.footer .container{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}

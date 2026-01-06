@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>c&amp;b dom | Soboslikarski radovi</title>
+  <meta name="description" content="Soboslikarski radovi: bojanje, gletanje, krečenje. Brzo, čisto i povoljno. Zagreb i okolica." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="container">
+    <div class="brand">c&amp;b dom</div>
+    <nav class="nav">
+      <a href="#usluge">Usluge</a>
+      <a href="#galerija">Galerija</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn" href="#kontakt">Zatraži ponudu</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Soboslikarski radovi bez stresa</h1>
+        <p>Bojanje, gletanje, krečenje i uređenje interijera. Radimo brzo, uredno i s dogovorenom cijenom.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#kontakt">Zatraži besplatnu procjenu</a>
+          <a class="btn btn-outline" href="tel:+385957845330">Nazovi</a>
+        </div>
+        <ul class="bullets">
+          <li>✅ Zagreb i okolica</li>
+          <li>✅ Čistoća i zaštita prostora</li>
+          <li>✅ Rokovi i garancija dogovora</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Brzi upit</h3>
+        <p class="muted">Pošalji 2 slike + kvadraturu i javimo cijenu.</p>
+        <a class="btn btn-primary" href="https://wa.me/385957845330">WhatsApp</a>
+        <a class="btn btn-outline" href="mailto:r.m.charlie@proton.me">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="usluge" class="section">
+    <div class="container">
+      <h2>Usluge</h2>
+      <div class="grid">
+        <div class="card"><h3>Bojanje i krečenje</h3><p>Priprema, zaštita, 1–2 premaza kvalitetnim bojama.</p></div>
+        <div class="card"><h3>Gletanje i brušenje</h3><p>Ravne površine spremne za savršen završni sloj.</p></div>
+        <div class="card"><h3>Sanacija pukotina</h3><p>Popravci, bandažiranje, kitanje, završna obrada.</p></div>
+        <div class="card"><h3>Manji knauf radovi</h3><p>Pregrade, spušteni stropovi (po dogovoru).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galerija" class="section alt">
+    <div class="container">
+      <h2>Galerija</h2>
+      <p class="muted">Dodaj svoje slike prije/poslije (4–8 kom) za jači dojam.</p>
+      <div class="gallery">
+        <div class="ph">Prije/poslije 1</div>
+        <div class="ph">Prije/poslije 2</div>
+        <div class="ph">Prije/poslije 3</div>
+        <div class="ph">Prije/poslije 4</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Recenzije</h2>
+      <div class="grid">
+        <div class="card"><p>“Brzo i uredno, sve po dogovoru.”</p><span class="muted">— Klijent, Zagreb</span></div>
+        <div class="card"><p>“Odlična priprema i bez mrlja. Preporuka.”</p><span class="muted">— Klijent, Sesvete</span></div>
+        <div class="card"><p>“Korektna cijena i rokovi.”</p><span class="muted">— Klijent, Velika Gorica</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="section alt">
+    <div class="container">
+      <h2>Kontakt</h2>
+      <div class="contact">
+        <div class="card">
+          <h3>Javi se</h3>
+          <p><b>Telefon:</b> <a href="tel:+385957845330">+385 95 784 5330</a></p>
+          <p><b>Email:</b> <a href="mailto:r.m.charlie@proton.me">r.m.charlie@proton.me</a></p>
+          <p><b>Područje:</b> Zagreb i okolica</p>
+        </div>
+
+        <form class="card" action="mailto:r.m.charlie@proton.me" method="post" enctype="text/plain">
+          <h3>Upit</h3>
+          <label>Ime i prezime<input name="ime" required></label>
+          <label>Telefon<input name="telefon" required></label>
+          <label>Opis radova<textarea name="opis" rows="4" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Pošalji</button>
+          <p class="muted small">Napomena: forma otvara tvoj email app. Za “pravu” formu bez mail app-a kasnije spojimo Formspree.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div>© <span id="year"></span> c&amp;b dom</div>
+    <div class="muted small">Ako koristimo kolačiće/analitiku, dodaje se cookie banner i politika privatnosti.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
